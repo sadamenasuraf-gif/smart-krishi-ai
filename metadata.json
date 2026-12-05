@@ -1,0 +1,6 @@
+{
+  "name": "Krishi Bondhu AI",
+  "description": "Smart Farming Assistant of Bangladesh in Bengali with AI Plant Doctor, Smart Weather, Crop Profit Calculator, Pest Alerts, Crop Planner, and Gemini Agriculture Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

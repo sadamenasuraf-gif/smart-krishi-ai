@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Krishi Bondhu AI</string>
+    <string name="app_name_bn">কৃষি বন্ধু AI</string>
+    <string name="app_tagline_bn">বাংলাদেশের স্মার্ট কৃষি সহায়ক</string>
+    <string name="plant_doctor_disclaimer">সতর্কবার্তা: এটি একটি এআই-ভিত্তিক প্রাথমিক ধারণা মাত্র, শতভাগ নিশ্চিত চিকিৎসা নয়। গুরুতর রোগ বা সমস্যার ক্ষেত্রে অনুগ্রহ করে নিকটস্থ উপজেলা কৃষি অফিস বা উপ-সহকারী কৃষি কর্মকর্তার পরামর্শ নিন।</string>
+    <string name="krishi_call_center">১৬১২৩</string>
+    <string name="krishi_call_center_alt">৩৩৩১</string>
+</resources>
